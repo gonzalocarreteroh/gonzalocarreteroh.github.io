@@ -5,12 +5,13 @@ tags:
 ---
 Currently reading:
 
-- [[Taiwan Travelogue]] - Yang Shuang-zi
+- [[Hard-Boiled Wonderland and the End of the World]] - Haruki Murakami
 
 Some of the most recent books I have read, in reverse chronological order.
 
 | Title                                    | Author                      |
 | :--------------------------------------- | :-------------------------- |
+| [[Taiwan Travelogue]]                    | Yáng Shuāngzǐ               |
 | [[Crime and Punishment]]                 | Fyodor Dostoevsky           |
 | [[Understanding Living Systems]]         | Raymond Noble & Denis Noble |
 | [[The Return]]                           | Fred Uhlman                 |
