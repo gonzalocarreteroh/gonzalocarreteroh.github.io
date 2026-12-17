@@ -3,6 +3,10 @@ import style from "./styles/footer.scss"
 // import { version } from "../../package.json"
 import { i18n } from "../i18n"
 
+// UW CS Webring (https://github.com/JusGu/uwatering)
+const WEBRING = "https://cs.uwatering.com"
+const SITE = "https://gonzalocarreteroh.github.io"
+
 interface Options {
   links: Record<string, string>
 }
@@ -24,6 +28,17 @@ export default ((opts?: Options) => {
             </li>
           ))}
         </ul>
+        <div class="webring">
+          <a href={`${WEBRING}/#${SITE}?nav=prev`} aria-label="Previous site in the CS Webring">
+            ←
+          </a>
+          <a href={`${WEBRING}/#${SITE}`} target="_blank" aria-label="UW CS Webring">
+            <span class="webring-icon" role="img" aria-label="CS Webring" />
+          </a>
+          <a href={`${WEBRING}/#${SITE}?nav=next`} aria-label="Next site in the CS Webring">
+            →
+          </a>
+        </div>
       </footer>
     )
   }
